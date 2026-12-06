@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal da Legislação do Império — Império.gov.br</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="modo-normal">
+
+  <div class="barra-imperio-gov">
+    <div class="container">
+      <strong>Império.gov.br</strong>
+      <span>Presidência do Parlamento • Secretaria de Estado dos Negócios</span>
+    </div>
+  </div>
+
+  <header class="cabecalho-portal">
+    <div class="container">
+      <h1>Portal da Legislação do Império</h1>
+      <p>Subsecretaria para Assuntos Jurídicos</p>
+    </div>
+  </header>
+  <div class="barra-acessibilidade">
+    <div class="container flex-between">
+      <nav id="breadcrumb-lista">
+        <a href="#" onclick="navegarPara('home'); return false;">🏠 Página Inicial</a> › Portal da Legislação do Império
+      </nav>
+      <div>
+        <button type="button" onclick="alternarAltoContraste()">Alto Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="conteudo-principal" class="container layout-grid">
+    <aside id="menu-lateral" class="sidebar-azul">
+      <div class="menu-grupo">
+        <h3>LEGISLAÇÃO HISTÓRICA</h3>
+        <ul>
+          <li><a href="#" onclick="abrirCategoria('constituicoes-anteriores'); return false;">Constituições Anteriores (1824)</a></li>
+          <li><a href="#" onclick="abrirCategoria('leis-imperio-historico'); return false;">Leis do Primeiro e Segundo Reinado</a></li>
+          <li><a href="#" onclick="abrirCategoria('cartas-lei'); return false;">Cartas de Lei e Alvarás</a></li>
+        </ul>
+      </div>
+      <div class="menu-grupo">
+        <h3>UNIÃO IMPERIAL E OUTROS</h3>
+        <ul>
+          <li><a href="#" onclick="abrirCategoria('resenha-diaria'); return false;">Diário Oficial / Resenha Diária</a></li>
+          <li><a href="#" onclick="abrirCategoria('casa-imperial'); return false;">Casa Imperial e Nobiliarquia</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="area-conteudo">
+            <div id="view-home">
+        <div class="box-busca">
+          <label for="campo-busca">Busque pela epígrafe ou pela ementa</label>
+          <input type="text" id="campo-busca" placeholder="Ex.: Lei 3.353, Constituição 1952, Infante ou escravidão" oninput="executarBusca(this.value)" />
+          <a href="#" class="link-layout-classico-home" onclick="abrirAto('constituicao-1952', true); return false;">
+            Acesse os atos no layout clássico aqui ›
+          </a>
+          <div id="resultados-busca" class="resultados-busca" hidden></div>
+        </div>
+
+        <h2 class="titulo-secao">Legislação Imperial e Nacional</h2>
+        <div class="grid-categorias">
+          <button type="button" class="card-especie" onclick="abrirAto('constituicao-1952', false)">Constituição Política</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('leis-ordinarias')">Leis Ordinárias</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('leis-delegadas')">Leis Delegadas</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('decretos-leis')">Decretos-Leis Imperiais</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('decretos')">Decretos Imperiais</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('cartas-lei')">Cartas de Lei</button>
+          <button type="button" class="card-especie" onclick="abrirCategoria('resenha-diaria')">Resenha Diária</button>
+        </div>
+      </div>
+
+      <div id="view-categoria" hidden>
+        <h1 id="cat-titulo">Categoria</h1>
+        <p id="cat-descricao"></p>
+        <div id="filtro-meses-box" class="box-filtros-grade" hidden></div>
+        <div id="filtro-anos-box" class="box-filtros-grade" hidden></div>
+        <p id="indicador-filtro"></p>
+        <table class="tabela-atos">
+          <thead>
+            <tr>
+              <th>Nº DO ATO</th>
+              <th>EMENTA</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-atos-corpo"></tbody>
+        </table>
+      </div>
+
+      <div id="view-ato-normal" hidden>
+        <div class="subcabecalho-ato-normal">
+          <strong>Presidência do Parlamento</strong> — Secretaria de Estado dos Negócios — Subsecretaria para Assuntos Jurídicos
+        </div>
+        <div class="barra-opcoes-ato">
+          <button type="button" onclick="alternarModoClassico(true)">Texto no layout clássico</button>
+          <a id="btn-texto-original-externo" href="#" target="_blank" rel="noopener noreferrer" hidden>Ver texto original</a>
+        </div>
+        <article id="texto-ato-normal-corpo" class="texto-legal-container"></article>
+      </div>
+    </section>
+  </main>
+    <div id="view-ato-classico" class="modo-classico-container" hidden>
+    <div class="barra-retorno-classico">
+      <span>Layout Clássico</span>
+      <div>
+        <a id="link-original-classico" href="#" target="_blank" rel="noopener noreferrer" hidden>Ver texto original</a>
+        <button type="button" onclick="alternarModoClassico(false)">Voltar ao Layout Moderno</button>
+      </div>
+    </div>
+
+    <div class="pagina-planalto-classica">
+      <table class="cabecalho-planalto-tabela">
+        <tr>
+          <td class="celula-brasao-classico">IMPÉRIO<br />DO BRASIL</td>
+          <td class="celula-titulos-classicos">
+            <div class="titulo-oliva-1">Presidência do Parlamento</div>
+            <div class="titulo-oliva-2">Secretaria de Estado dos Negócios</div>
+            <div class="titulo-oliva-3">Subsecretaria para Assuntos Jurídicos</div>
+          </td>
+        </tr>
+      </table>
+      <div id="texto-ato-classico-corpo" class="corpo-planalto-classico"></div>
+    </div>
+  </div>
+
+  <footer class="rodape-portal">
+    <div class="container">
+      <p><strong>Presidência do Parlamento</strong> — Secretaria de Estado dos Negócios — Subsecretaria para Assuntos Jurídicos</p>
+      <p>© Império do Brasil — Império.gov.br</p>
+    </div>
+  </footer>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script src="dados-leis.js"></script>
+</body>
+</html>
