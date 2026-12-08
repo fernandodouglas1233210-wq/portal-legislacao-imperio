@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" con[span_8](start_span)[span_8](end_span)tent="width=device-width, initial-scale=1.0">
+  <title>Espécies Normativas — Portal da Legislação do Império</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar-brand">
+    <div class="container topbar-brand-inner">
+      <a class="brand-pill" href="index.html">
+        <span>Império.<span class="accent-green">gov</span>.<span class="accent-gold">br</span></span>
+      </a>
+      <span class="topbar-status">Legislação Oficial do Império do Brasil · 1952</span>
+    </div>
+  </div>
+
+  <div class="accessibility-bar">
+    <div class="container accessibility-inner">
+      <nav class="skip-links" aria-label="Atalhos de acessibilidade">
+        <a href="#categoria-content">Ir para o conteúdo <kbd>1</kbd></a>
+        <a href="#menu-lateral">Ir para o menu <kbd>2</kbd></a>
+        <a href="#rodape">Ir para o rodapé <kbd>4</kbd></a>
+      </nav>
+      <div class="access-actions">
+        <a href="saibamais.html#acessibilidade">Acessibilidade</a>
+        <button type="button" data-toggle-contrast>Alto Contraste</button>
+        <a href="saibamais.html#mapa">Mapa do Site</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="portal-header">
+    <div class="container portal-header-inner">
+      <div class="portal-title-group">
+        <img
+          class="portal-brasao"
+          src="assets/brasao-imperio.svg"
+          onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/8/84/Coat_of_arms_of_Brazil_%281853%E2%80%931889%29.svg';"
+          alt="Brasão de Armas do Império do Brasil"
+        >
+        <div>
+          <h1 class="portal-title">Portal da Legislação do Império</h1>
+          <p class="portal-hierarchy">Presidência do Parlamento · Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos</p>
+        </div>
+      </div>
+      <a class="btn-outline" href="saibamais.html">Saiba mais</a>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="index.html">Página Inicial</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="index.html#sec-legislacao">Legislação do Império</a>
+      <span class="breadcrumb-sep">›</span>
+      <span id="breadcrumb-current">Categoria</span>
+    </div>
+  </div>
+
+  <div class="container main-layout">
+    <aside id="menu-lateral" class="sidebar-nav" aria-label="Navegação por categorias">
+      <div class="accordion-item open">
+        <button type="button" class="accordion-trigger" aria-expanded="true">
+          <span>Legislação Imperial</span>
+          <span class="accordion-chevron">▾</span>
+        </button>
+        <div class="accordion-panel">
+          <a href="categoria.html?tipo=constituicao">Constituição</a>
+          <a href="categoria.html?tipo=emendas">Emendas Constitucionais</a>
+          <a href="categoria.html?tipo=leis">Leis</a>
+          <a href="categoria.html?tipo=decretos-leis">Decretos-Leis</a>
+          <a href="categoria.html?tipo=resolucoes">Resoluções</a>
+          <a href="categoria.html?tipo=aii">Atos Institucionais Imperiais</a>
+          <a href="categoria.html?tipo=executivos">Decretos e Leis Executivas</a>
+          <a href="categoria.html?tipo=imperiais">Atos do Monarca</a>
+          <a href="categoria.html?tipo=correlatos">Demais Atos Normativos</a>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button type="button" class="accordion-trigger" aria-expanded="false">
+          <span>Outros Acessos</span>
+          <span class="accordion-chevron">▾</span>
+        </button>
+        <div class="accordion-panel">
+          <a href="diario-oficial.html">Diário Oficial do Império (DOI)</a>
+          <a href="classico.html?id=constituicao-1952">Layout Clássico (Texto Original)</a>
+        </div>
+      </div>
+    </aside>
+
+    <main id="categoria-content"></main>
+  </div>
+
+  <footer id="rodape" class="portal-footer">
+    <div class="container">
+      <div class="footer-hierarchy">
+        <strong>Presidência do Parlamento</strong>
+        <div>Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos</div>
+        <div>Palácio Imperial — Capital do Rio de Janeiro</div>
+      </div>
+      <div class="footer-copy">© 1952 Império do Brasil · Império.gov.br · Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <script src="data/atos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
