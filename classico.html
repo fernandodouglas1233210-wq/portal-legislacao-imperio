@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="vi[span_5](start_span)[span_5](end_span)ewport" con[span_10](start_span)[span_10](end_span)tent="width=device-width, initial-scale=1.0">
+  <title>Leitura de Ato — Portal da Legislação do Império</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="reader-topbar">
+    <div class="container reader-topbar-inner">
+      <a href="index.html" title="Voltar à página inicial">
+        <img
+          class="portal-brasao"
+          src="assets/brasao-imperio.svg"
+          onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/8/84/Coat_of_arms_of_Brazil_%281853%E2%80%931889%29.svg';"
+          alt="Brasão de Armas do Império do Brasil"
+        >
+      </a>
+      <div class="reader-hierarchy-center">
+        <div class="h-top">Presidência do Parlamento</div>
+        <div class="h-mid">Secretaria de Estado dos Negócios</div>
+        <div class="h-sub">Subsecretaria para Assuntos Jurídicos</div>
+      </div>
+      <div class="reader-controls">
+        <button type="button" class="ctrl-btn" data-font-inc title="Aumentar fonte">A+</button>
+        <button type="button" class="ctrl-btn" data-font-dec title="Diminuir fonte">A−</button>
+        <button type="button" class="ctrl-btn" data-toggle-contrast title="Alternar alto contraste">Contraste</button>
+        <button type="button" class="ctrl-btn" onclick="window.print()">Imprimir</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar">
+    <div class="container reader-subbar">
+      <div>
+        <a href="index.html">Página Inicial</a>
+        <span class="breadcrumb-sep">›</span>
+        <span id="breadcrumb-act">Ato Normativo</span>
+      </div>
+      <a id="btn-to-classic" class="btn-outline" href="classico.html">Texto no layout clássico</a>
+    </div>
+  </div>
+
+  <main class="container" style="padding-top: 20px;">
+    <details class="toc-accordion" style="max-width:920px;margin:0 auto 20px;">
+      <summary>
+        <span id="toc-summary-label">Sumário</span>
+        <span>▾</span>
+      </summary>
+      <div id="toc-list" class="toc-list"></div>
+    </details>
+
+    <article id="modern-act-container" class="act-paper-modern"></article>
+  </main>
+
+  <footer id="rodape" class="portal-footer">
+    <div class="container">
+      <div class="footer-hierarchy">
+        <strong>Presidência do Parlamento</strong>
+        <div>Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos</div>
+        <div>Palácio Imperial — Capital do Rio de Janeiro</div>
+      </div>
+      <div class="footer-copy">© 1952 Império do Brasil · Império.gov.br · Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <script src="data/atos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
